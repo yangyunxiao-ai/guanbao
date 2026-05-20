@@ -1,0 +1,23 @@
+# 构建产物
+build/
+dist/
+*.spec
+*.exe
+*.pkg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时文件
+test.png
+*.tmp
+
+# 文档
+*.docx
+*.doc
+
+# IDE
+.vscode/
+.idea/
